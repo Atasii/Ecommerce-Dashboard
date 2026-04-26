@@ -26,6 +26,6 @@ streamlit run app.py  # launch dashboard
 
 <p align="center">
   <img src="screenshots/revenue_trends.png" width="32%"/>
-  <img src="screenshots/categories_payment_types.png" width="32%"/>
+  <img src="screenshots/catagories_payment_types.png" width="32%"/>
   <img src="screenshots/monthly_revenue.png" width="32%"/>
 </p>
