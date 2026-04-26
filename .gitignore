@@ -1,0 +1,7 @@
+# .gitignore
+venv/
+data/           ← dataset is too large to commit
+db/*.db         ← SQLite DB is derived, not source
+__pycache__/
+*.pyc
+.kaggle/
